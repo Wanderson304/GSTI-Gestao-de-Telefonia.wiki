@@ -2,3 +2,4 @@
 **Artigos**
 
 [Gestão de telefonia](https://www.nvoip.com.br/blog/gestao-de-telefonia/) <br>
+[Confira 7 dicas para otimizar a gestão de telefonia em sua empresa](https://ecotelecom.com.br/confira-7-dicas-para-otimizar-a-gestao-de-telefonia-em-sua-empresa/) <br>
