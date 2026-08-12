@@ -1,6 +1,8 @@
 
 **Gestão de PABX Física**
 
+Associado a [Sistemas de Portaria](https://github.com/Wanderson304/SGI-CFTV/wiki/5.0-%E2%80%90-Sistemas-de-Portaria) <br>
+
 **Artigos**
 
 [Entenda o que é PABX e porque você precisa dele](https://www.nvoip.com.br/blog/entenda-o-que-e-pabx-e-porque-voce-precisa-dele/) <br>
