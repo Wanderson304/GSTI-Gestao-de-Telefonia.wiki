@@ -21,6 +21,10 @@ Associado a [Sistemas de Portaria](https://github.com/Wanderson304/SGI-CFTV/wiki
 
 [Manual Central De Comunicação Condominial Intelbras Comunic 48]() <br>
 
+[CONFIGURAÇÃO DA CENTRAL COMUNIC 48 - VIA SOFTWARE](https://www.youtube.com/watch?v=7PuzWLyYi3M) <br>
+[CONFIGURAÇÃO PABX!!! CONECTA+ e MODULARE+!!! - TECHSERVICEONE WELTON](https://www.youtube.com/watch?v=__RuHhxOvso) <br>
+[Como programar a central Modulare mais](https://www.youtube.com/watch?v=LtTLrnFSu-U) <br>
+
 [Central Comunic 48- Programação Individual pelo Ramal](https://www.youtube.com/watch?v=QiETZie2lzY) <br>
 [Como instalar e Programar interfone XPE48 na central Comunic 48 intelbras](https://www.youtube.com/watch?v=vd-HyAc1OJM) <br>
 [Central de Interfone Comunic 48 Intelbras](https://www.youtube.com/watch?v=q71dXtjFWLw) - [[BASE]] <br>
