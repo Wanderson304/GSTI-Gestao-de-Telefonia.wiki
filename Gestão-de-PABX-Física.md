@@ -1,5 +1,5 @@
 
-**Gestão de PABX**
+**Gestão de PABX Física**
 
 **Artigos**
 
