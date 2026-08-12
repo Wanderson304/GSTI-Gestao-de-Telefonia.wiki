@@ -10,6 +10,7 @@ Associado a [Sistemas de Portaria](https://github.com/Wanderson304/SGI-CFTV/wiki
 **CENTRAL TELEFÔNICA MULTITOC 208 - 8 Ramais**
 
 [Manual MULTITOK 208]() <br>
+[Opção de compra](https://www.mercadolivre.com.br/central-pabx-208-multitoc-2-linhas-8-ramais/p/MLB24666836#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=e9bd2265-9f87-47d6-a804-fd340d13ee8c&wid=MLB3506129253&sid=search) <br>
 
 [Central Pabx 208 Multitoc 2 Linhas 8 Ramais](https://www.youtube.com/watch?v=krPUTgevCj0) <br>
 [CONHEÇA A CENTRAL TELEFÔNICA FEITA PARA PEQUENAS EMPRESAS - MULTITOK 208](https://www.youtube.com/watch?v=ks0xrZngfHY) <br>
@@ -20,6 +21,7 @@ Associado a [Sistemas de Portaria](https://github.com/Wanderson304/SGI-CFTV/wiki
 **Central De Comunicação Condominial Intelbras Comunic 48**
 
 [Manual Central De Comunicação Condominial Intelbras Comunic 48]() <br>
+[Opção de compra](https://www.mercadolivre.com.br/central-de-comunicacao-condominial-intelbras-comunic-48/p/MLB29649868?pdp_filters=shipping:mercadoenvios%7Cseller_id:2290266291#intervention_type=seller&position=1&search_layout=grid&type=cart_intervention&tracking_id=00ddd59a-f976-4d6d-8e44-1f06323b70ef) <br>
 
 [CONFIGURAÇÃO DA CENTRAL COMUNIC 48 - VIA SOFTWARE](https://www.youtube.com/watch?v=7PuzWLyYi3M) <br>
 [CONFIGURAÇÃO PABX!!! CONECTA+ e MODULARE+!!! - TECHSERVICEONE WELTON](https://www.youtube.com/watch?v=__RuHhxOvso) <br>
