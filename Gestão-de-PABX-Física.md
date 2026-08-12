@@ -14,3 +14,15 @@
 [Gênio da Segurança :central telefônica Multitoc](https://www.youtube.com/watch?v=v27danJ_OXQ) - [[BASE]] <br>
 [Central PABX chegou](https://www.youtube.com/watch?v=09nvvXSqFfU) - [[BASE]] <br>
 [Pabx Multitoc 208 - Dicas de Funcionamento](https://www.youtube.com/watch?v=Y9ot7fPPBEk) - [[BASE]] <br>
+
+**Central De Comunicação Condominial Intelbras Comunic 48**
+
+[Manual Central De Comunicação Condominial Intelbras Comunic 48]() <br>
+
+[Central Comunic 48- Programação Individual pelo Ramal](https://www.youtube.com/watch?v=QiETZie2lzY) <br>
+[Como instalar e Programar interfone XPE48 na central Comunic 48 intelbras](https://www.youtube.com/watch?v=vd-HyAc1OJM) <br>
+[Central de Interfone Comunic 48 Intelbras](https://www.youtube.com/watch?v=q71dXtjFWLw) - [[BASE]] <br>
+[]() <br>
+[]() <br>
+
+
