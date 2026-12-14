@@ -1,5 +1,6 @@
-
 **Formação**
+
+Associado a [PABX](https://github.com/Wanderson304/GSTI-Gestao-de-Telefonia/wiki/Gest%C3%A3o-de-PABX-F%C3%ADsica) <br>
 
 [O que é o protocolo SIP](https://academiaderedes.com/conteudos/redes-voip/sip/) <br>
 [Telefonia Voip - Na pratica](https://www.youtube.com/watch?v=rq26yfIqitw) <br>
