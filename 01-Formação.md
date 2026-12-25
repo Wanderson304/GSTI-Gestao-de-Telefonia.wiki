@@ -11,6 +11,7 @@ Associado a [Sistema de Portaria](https://github.com/Wanderson304/SGI-CFTV/wiki/
 [Transforme a comunicação analógica do condomínio em solução ip Intelbras](https://www.youtube.com/watch?v=RxRQZEW9nzA) <br>
 [Instale e configure interfonia IP para condomínio](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=catalogo/cursos_view.asp&CursoID=6615) <br>
 [Soluções SIP para condomínio](https://www.youtube.com/watch?v=uHt-GvQm-10) <br>
+[Fechadura AGL Ultra no Interfone e Botoeira : Ligação completa](https://www.youtube.com/watch?v=qMog_Kx4TUU) - [[BASE]] <br>
 
 [Saiba qual porteiro eletrônico instalar em um condomínio](https://www.youtube.com/watch?v=pCio0RxNPT0) <br>
 [INTERFONIA IP CONDOMINIAL INTELBRAS](https://www.youtube.com/watch?v=Xs3-lf1yaU0) <br>
